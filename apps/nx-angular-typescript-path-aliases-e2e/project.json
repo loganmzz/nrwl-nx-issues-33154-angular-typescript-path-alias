@@ -1,0 +1,9 @@
+{
+  "name": "nx-angular-typescript-path-aliases-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/nx-angular-typescript-path-aliases-e2e/src",
+  "implicitDependencies": ["nx-angular-typescript-path-aliases"],
+  "// targets": "to see all targets run: nx show project nx-angular-typescript-path-aliases-e2e --web",
+  "targets": {}
+}
